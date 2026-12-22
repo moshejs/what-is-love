@@ -22,7 +22,7 @@ const SITE_URL = 'https://moshejs.github.io/what-is-love/'
 const BASE = process.env.PAGES_BASE_PATH || ''
 const TITLE = 'only love.'
 const DESCRIPTION =
-  'There are only four questions of value in life. What is sacred? Of what is the spirit made? What is worth living for? What is worth dying for? The answer to each is the same.'
+  'A scroll-driven piece in candlelight: four dark rooms, one question in each, and a single flame that lasts long enough to answer them all.'
 const SHARE_IMAGE = {
   url: `${SITE_URL}og.jpg`,
   width: 1200,
