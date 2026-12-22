@@ -29,6 +29,12 @@ npm run dev     # http://localhost:3000
 npm run build   # static production build
 ```
 
+## Use it for a book
+
+[`template/`](template/README.md) holds the same scroll as a starting point for an
+author's launch page, edited through one content file. It is a separate app and
+isn't part of this site's build.
+
 ## How it's made
 
 Next.js (app router) + plain JavaScript, CSS, and a single Canvas 2D surface. No
